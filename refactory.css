@@ -1,0 +1,197 @@
+body {
+    font-size: arial;
+}
+
+body p {
+    line-height: 30px;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    
+
+    ul {
+        display: flex;
+        list-style-type: none;
+        justify-content: space-between;
+        gap: 30px;
+
+        li a {
+            text-decoration: none;
+            font-weight: bolder;
+            font-size: large;
+            color: white;
+            font-family: vendetta, sans-serif;
+
+        }
+    }
+}
+.background {
+      background-image: url(https://refactory.academy/wp-content/uploads/2025/08/0G2A8223-2048x1365.jpg);
+    min-height: 100vh;
+}
+
+ a:hover, a:active {
+    background-color: aliceblue;
+    color: rgb(75, 2, 75);
+
+ }
+
+ 
+
+ .hero{
+    display: block;
+    justify-content: center;
+    margin-top: 70%;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma;
+    padding:0;
+
+
+    }
+ 
+
+ .hero h1, .hero p {
+ display: block;
+ justify-content: center;
+ margin-top:0;
+ }
+
+ .hero-buttons a {
+   border: solid 2px color(from coloe srgb r g b);
+   border-radius: 5px;
+    padding: 15px;
+    font-size: small;
+    align-items: center;
+ }
+
+ .a{
+    color: white;
+    background-color: rgb(75, 2, 75);
+  
+    
+    
+
+
+ }
+
+.b{
+    color: white;
+    background-color: rgb(204, 201, 40);
+ }
+ 
+.c{
+    color: rgb(75, 2, 75);;
+    background-color: rgb(255, 255, 255);
+ }
+ .hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+   padding-bottom: 30px;
+ }
+ .section{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(247, 246, 246);
+    padding: 50px;
+    gap: 50px;
+ }
+
+ .section div{
+    font-size: large;
+    font-family: Arial, Helvetica;
+    line-height: 20px;
+
+ }
+
+ h2 {
+    color: white;
+    font-size: medium;
+    text-align: center;
+ }
+
+ h3 {
+    color: rgb(0, 219, 219);
+
+ }
+
+ .gallery {
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma;
+
+ }
+
+ .gally {
+    display: block;
+    flex-direction: row;
+    max-width: 400px;
+    line-height: 20px;
+    color: blueviolet;
+
+    a {
+        text-decoration: none;
+        padding: 10px 20px;
+        background-color: rgb(214, 214, 12);
+        font-weight: bold;
+        border-radius: 10px;
+        color: white;
+    }
+ }
+ .gall {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: auto;
+    
+
+ }
+
+ footer {
+    background-image: linear-gradient(to right,rgb(75,2,75),#e52e71);
+    
+ }
+ .footer{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px 220px;
+    align-items: start;
+
+    div {
+        margin: 0;
+    }
+
+    div ul {
+        justify-content: space-between;
+        list-style: none;
+    }
+
+    div p {
+        font-family: arial;
+        line-height: 35px;
+        color: white;
+    }
+
+    div ul li a {
+        text-decoration: none;
+        color: white;
+    }
+
+ }
+ .image {
+    display: flex;
+    gap: 15px;
+    margin-left: 190px;
+    margin-bottom: 30px;
+    padding: 0 100px;
+  
+
+
+ }
+ 
+ hr {
+    max-width: 70%;
+ }
